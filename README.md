@@ -49,4 +49,3 @@ public/audio/afterglow-sample.wav
 ## Motion notes
 - Gallery scenes animate only while their room is in focus; hover a frame for tilt, parallax and a torch beam.
 - The waveform under the title reads the audio live (Web Audio analyser) and click-to-seeks; the hero glow pulses with the bass while playing.
-"# afterglow" 
