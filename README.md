@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/banner.svg" alt="AFTERGLOW by Elias Nova. Some moments never really leave." width="100%" />
+<img src="/banner.svg" alt="AFTERGLOW by Elias Nova. Some moments never really leave." width="100%" />
 
 <br />
 
